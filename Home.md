@@ -8,3 +8,5 @@
 |col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+![Comtronic Systems Logo](https://github.com/Matthew-Wilkerson-Portfolio/Validation-Information-Window-in-Debtmaster/blob/main/comtronic-systems-logo.svg)
