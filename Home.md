@@ -9,4 +9,6 @@
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+Your thoughts matter, if there were 3 things about Debtmaster that you love or would want to change? Submit your answer by clicking [Support@comtronic.com](mailto:matthew.wilkerson@comtronic.com)
+
 ![Comtronic Systems Logo](https://github.com/Matthew-Wilkerson-Portfolio/Validation-Information-Window-in-Debtmaster/blob/main/comtronic-systems-logo.svg)
