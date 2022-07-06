@@ -1,6 +1,10 @@
 # Welcome to Matthew Wilkerson's assistance on Regulation F in Debtmaster.
 ## In this HelpDesk you will have better insight on what Regulation F is and how to fill out the Validation Notice Information Window in Debtmaster.
-### Click on the links below to continue with your Debtmaster Training, if you need more information on what Regulation F is click [here](https://tinyurl.com/bdep2tfx).
+### Click on the links below to continue with your Debtmaster Training, 
+
+Need more information on Regulation F? click [here](https://tinyurl.com/bdep2tfx).
+
+
 
 | column1 | column2 | column 3 |
 ---|---|---|
