@@ -14,7 +14,7 @@ Choose one of Last statement date, Charge-off date, Last payment date, Transacti
 
  
 
-**Account Balances on the Itemization Date**
+## Account Balances on the Itemization Date
 
  
 **Principal**
